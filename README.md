@@ -32,4 +32,6 @@ Este repositorio funciona como una **exhibición de habilidades técnicas**. Act
 
 Créditos y Recursos
 Diseño UI: Mazer Admin Dashboard.
+
 Lógica y Desarrollo: Alieth7.
+
