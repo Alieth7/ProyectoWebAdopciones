@@ -8,8 +8,8 @@
         <div class="d-flex justify-content-between align-items-center">
             <div class="logo">
             <!--CONTROLAR QUE REDIRIJA A LA VISTA DASHBOARD CORRESPONDIENTE SEGUN ROL ya no puedo poner { rout(' vistaadmin ') } -->
-                <a href="       "><img src="{{asset('adminmaze/compiled/svg/logo.svg')}}" alt="Logo" srcset=""></a>
-                <h5>ADMINISTRADOR</h5>
+                <a href="       "><img src="{{asset('adminmaze/compiled/svg/favicon.svg')}}"  alt="" srcset=""> PANEL</a>
+                <h5> ADMINISTRADOR</h5>
             </div>
 
 <!--color tema-->
@@ -177,11 +177,12 @@
 
             <!--Supervision mascotas  / SEGUIMIENTO NO supervision -->
             <li class="sidebar-item  ">
-                <a href=" "  class="sidebar-link"> <!--agregar url y crear vista, ruta y etc. modelo controlador migrate-->
+                @if(auth()->user()->rol==='admin')
+                <a href="{{route('zonas.index')}} "  class="sidebar-link"> <!--agregar url y crear vista, ruta y etc. modelo controlador migrate-->
                     <i class="bi bi-map"></i>
                     <span>Seguimiento de mascotas</span>
                 </a>
-                 
+                @endif
 
             </li>
             

@@ -20,6 +20,11 @@
     <link rel="stylesheet" href="{{asset('adminmaze/compiled/css/app.css')}}">
     <link rel="stylesheet" href="{{asset('adminmaze/compiled/css/app-dark.css')}}">
     <link rel="stylesheet" href="{{asset('adminmaze/compiled/css/iconly.css')}}">
+
+    <!-- Leaflet CSS (colocar dentro del head) -->
+    <link rel="stylesheet" href="{{ asset('adminmaze/leaflet/leaflet.css') }}">
+
+
 </head>
 
 <body>
@@ -50,6 +55,14 @@
     <!--tablas-->
     <script src="{{asset('adminmaze/extensions/simple-datatables/umd/simple-datatables.js')}}"></script>
     <script src="{{asset('adminmaze/static/js/pages/simple-datatables.js')}}"></script>
+
+
+    <!-- Define la ruta base a los assets de Leaflet para que mapa.js la use -->
+<script>window.LEAFLET_ASSET = "{{ asset('admintemplate/leaflet') }}";</script>
+
+<!-- Leaflet JS y nuestro script -->
+<script src="{{ asset('adminmaze/leaflet/leaflet.js') }}"></script>
+<script src="{{ asset('js/mapa.js') }}"></script>
 
 </body>
 

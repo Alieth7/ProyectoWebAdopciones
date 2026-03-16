@@ -4,7 +4,7 @@ use App\Http\Controllers\AuthController;
 use App\Http\Controllers\UsuarioController;
 use App\Http\Controllers\MascotaController;
 use App\Http\Controllers\PecheraController;
-
+use App\Http\Controllers\ZonaAsignadaController;
 use App\Http\Controllers\ExportarController;
 
 
@@ -57,7 +57,12 @@ Route::middleware(['auth','rol:admin'])->group(function(){
     Route::get('/exportar/mascotas/pdf',[ExportarController::class,'exportarPdfMascotas'])->name('exportar.mascotas.pdf');
     Route::get('/exportar/pecheras/pdf',[ExportarController::class,'exportarPdfPecheras'])->name('exportar.pecheras.pdf');
 
-    });
+    /**ruta mapa */
+   /* Admin: vista del mapa con todas las zonas */
+   /* admin: ver mapa general y gestión de zonas */
+    Route::get('/zonas/admin', [ZonaAsignadaController::class, 'mostrarZona'])->name('zonas.index');
+
+});
     
 
 /*ruta para usuario coordinador 'trabajador'*/
@@ -76,6 +81,15 @@ Route::middleware(['auth','rol:usuario'])->group(function(){
 
 
 /*rutas pertenecientes a usuario o adoptante*/
+
+/**ruta epara la zona asignada o mapa
+ * // usuario/adoptante: ver su zona
+Route::get('/zonas/mine', [ZonaAsignadaController::class, 'mine'])->name('zonas.mine');
+// crear zona (si lo permites desde front)
+Route::post('/zonas', [ZonaAsignadaController::class, 'store'])->name('zonas.store');
+
+
+ */
 
 });
 

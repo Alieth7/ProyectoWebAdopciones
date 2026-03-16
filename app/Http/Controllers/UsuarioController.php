@@ -242,10 +242,13 @@ class UsuarioController extends Controller
 
     /**
      * Remove the specified resource from storage.
+     * 
+     * crear un metodo para solo modificar el estado de eliminado de 1 a 0
+     * 
      */
     public function destroy(Usuario $usuario)
     {
-        //eliminar registro
+        //eliminar registro 
         $usuario->delete();
         return redirect()->route('usuarios.index')->with('success','Usuario eliminado');
     }
