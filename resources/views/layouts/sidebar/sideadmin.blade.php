@@ -8,7 +8,7 @@
         <div class="d-flex justify-content-between align-items-center">
             <div class="logo">
             <!--CONTROLAR QUE REDIRIJA A LA VISTA DASHBOARD CORRESPONDIENTE SEGUN ROL ya no puedo poner { rout(' vistaadmin ') } -->
-                <a href="       "><img src="{{asset('adminmaze/compiled/svg/logo.svg')}}" alt="Logo" srcset=""></a>
+                <a href="       "><img src="{{asset('adminmaze/compiled/svg/favicon.svg')}}" alt="Logo" srcset="PANEL"></a>
                 <h5>ADMINISTRADOR</h5>
             </div>
 
@@ -95,16 +95,7 @@
                         @endif
                         
                     </li>
-                    
-                    <li class="submenu-item  ">
-                        @if(auth()->user()->rol==='admin')
-                        <a href="{{route('pechera.index')}}" class="submenu-link">
-                            <i class="bi bi-user "></i>
-                            <span>Pecheras</span>
-                        </a>
-                        @endif
-                        
-                    </li>   
+                      
                 </ul>
             </li>
            

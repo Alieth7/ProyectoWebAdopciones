@@ -3,8 +3,6 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\UsuarioController;
 use App\Http\Controllers\MascotaController;
-use App\Http\Controllers\PecheraController;
-
 use App\Http\Controllers\ExportarController;
 
 
@@ -50,13 +48,10 @@ Route::middleware(['auth','rol:admin'])->group(function(){
     /**Rutas de cruds*/
     Route::resource('usuarios', UsuarioController::class);
     Route::resource('mascota', MascotaController::class);
-    Route::resource('pechera',PecheraController::class);
 
     /**Rutas de reportes*/
     Route::get('/exportar/usuarios/pdf',[ExportarController::class,'exportarPdfUsuarios'])->name('exportar.usuarios.pdf');
     Route::get('/exportar/mascotas/pdf',[ExportarController::class,'exportarPdfMascotas'])->name('exportar.mascotas.pdf');
-    Route::get('/exportar/pecheras/pdf',[ExportarController::class,'exportarPdfPecheras'])->name('exportar.pecheras.pdf');
-
     });
     
 

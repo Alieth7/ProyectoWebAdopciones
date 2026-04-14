@@ -31,12 +31,4 @@ class ExportarController extends Controller
     $pdf ->setPaper('letter','landscape');
     return $pdf->stream('mascotas.pdf');   
     }
-
-    public function exportarPdfPecheras(){
-    $pecheras = Pechera::all();
-    $pdf = Pdf::loadView('exportar.pecheras-pdf', compact('pecheras'));
-    $pdf ->setPaper('letter');
-    return $pdf->stream('pecheras.pdf');
-    }
-
 }
