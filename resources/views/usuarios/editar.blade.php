@@ -28,8 +28,10 @@
     <label>Sexo: </label>            <input name="sexo"         value="{{ $usuarios->sexo }}" required><br>
     <label>Direccion: </label>       <input name="direccion"    value="{{ $usuarios->direccion }}" required><br>
 
-    <button type="submit">Actualizar</button>
-
+    <div>
+            <button type="submit" class="btn btn-primary"> <i class="bi bi-save"></i> Actualizar </button> //icono para actualizar
+            <a href="{{route('usuarios.index')}} " class="btn icon btn-danger" onclick="return confirm('Esta seguro de cancelar la actualizacíon?')"> <i class="bi bi-x lg"></i> Cancelar </a>        
+    </div>
 </form>
 <!--hasta aca-->
 @endsection

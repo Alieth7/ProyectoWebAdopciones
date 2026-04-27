@@ -93,7 +93,7 @@
                     
                     <form action="{{route('mascota.destroy',$mascota)}}" method="POST" style="display: inline;">
                         @csrf @method('DELETE')
-                        <button class="btn btn-danger"  type="submit" onclick="return confirm('Eliminar mascota?')">
+                        <button class="btn btn-danger"  type="submit" onclick="return confirm('Eliminar mascota?')"> <i class="bi bi-trash3"></i>
                             Eliminar
                         </button>
                     </form>
