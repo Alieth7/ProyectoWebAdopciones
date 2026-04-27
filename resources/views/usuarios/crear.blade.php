@@ -43,9 +43,11 @@
         </select>
         <label>Direccion: </label>        <input name="direccion" required><br>
         <br>
-        
-        <button type="submit" >Guardar</button>
 
+        <div>
+            <button type="submit" class="btn btn-primary"> <i class="bi bi-save2"></i> Guardar </button>
+            <a href="{{route('usuarios.index')}} " class="btn icon btn-danger" onclick="return confirm('Esta seguro de cancelar el registro?')"><i class="bi bi-x lg"></i> Cancelar </a>        
+        </div>
     </form>
 
 <!--hasta aca-->

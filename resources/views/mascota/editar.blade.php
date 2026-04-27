@@ -54,8 +54,10 @@
         Agrega más opciones según tus razas 
     </select><br>
 
-
-    <button type="submit">Actualizar</button>
+    <div>
+        <button type="submit" class="btn btn-primary"> <i class="bi bi-save2"></i>Actualizar</button>
+        <a href="{{route('mascota.index')}}" class="btn icon btn-danger" onclick="return confirm('Esta seguro de cancelar la actualizacion?')"> <i class="bi bi-x lg"></i>Cancelar</a>
+    </div>
 
 </form>
 <!--hasta aca-->

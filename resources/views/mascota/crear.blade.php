@@ -63,8 +63,10 @@
         <!-- y así con todas tus razas -->
     </select>
 
-    <button type="submit" >Guardar</button>
-
+    <div>
+            <button type="submit" class="btn btn-primary"> <i class="bi bi-save"></i> Guardar </button>
+            <a href="{{route('mascota.index')}} " class="btn icon btn-danger" onclick="return confirm('Esta seguro de cancelar el registro?')"><i class="bi bi-x lg"></i> Cancelar </a>        
+        </div>
     </form>
 
 <!--hasta aca-->
